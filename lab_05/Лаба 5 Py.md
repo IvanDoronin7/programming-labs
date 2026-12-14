@@ -335,8 +335,9 @@ self.canvas.create_text(
 text=f"{d.height:.1f} м",  
 fill="blue"  
 )  
-  
+  ```
 # 4. Запуск программы  
+```
 def main():  
 drone = CargoDrone(payload=0)  
 app = DroneApp(drone)  
