@@ -50,13 +50,13 @@
   
 Необходимо реализовать следующие функции:
   
-find\_hotspots(rack\_dict, max\_temp=35.0) — определяет стойки, в которых температура превышает заданный предел.
+find_hotspots(rack_dict, max_temp=35.0) — определяет стойки, в которых температура превышает заданный предел.
 
   
-get\_rack\_averages(rack\_dict) — вычисляет среднюю температуру каждой стойки.
+get_rack_averages(rack_dict) — вычисляет среднюю температуру каждой стойки.
 
   
-get\_unique\_warnings(warning\_events) — формирует множество уникальных стоек с аварийными событиями.
+get_unique_warnings(warning_events) — формирует множество уникальных стоек с аварийными событиями.
 
   
 Главная программа должна получать допустимую температуру из аргументов командной строки, использовать профиль температур серверных стоек и выводить результаты анализа.
@@ -64,13 +64,13 @@ get\_unique\_warnings(warning\_events) — формирует множество
   
 **Разработка программы**
   
-Программа состоит из двух файлов: variant\_mod.py, содержащего основные функции обработки данных, и main.py, отвечающего за запуск и вывод результатов.
+Программа состоит из двух файлов: variant_mod.py, содержащего основные функции обработки данных, и main.py, отвечающего за запуск и вывод результатов.
 
   
-**Файл variant\_mod.py**
+**Файл variant_mod.py**
 ```python
   
-def find\_hotspots(rack\_dict, max\_temp=35.0):
+def find_hotspots(rack_dict, max_temp=35.0):
 
   
 """Находит стойки с превышением допустимой температуры."""
@@ -78,36 +78,36 @@ def find\_hotspots(rack\_dict, max\_temp=35.0):
   
 hotspots = {}
   
-for rack, temperatures in rack\_dict.items():
+for rack, temperatures in rack_dict.items():
 
   
-overheating = \[
+overheating = [
   
 temp for temp in temperatures
   
-if temp > max\_temp
+if temp > max_temp
   
-\]
+]
   
 if overheating:
   
-hotspots\[rack\] = overheating
+hotspots[rack] = overheating
   
 return hotspots
   
-def get\_rack\_averages(rack\_dict):
+def get_rack_averages(rack_dict):
   
 """Вычисляет среднюю температуру каждой стойки."""
 
   
 averages = {}
   
-for rack, temperatures in rack\_dict.items():
+for rack, temperatures in rack_dict.items():
 
   
 if temperatures:
   
-averages\[rack\] = round(
+averages[rack] = round(
   
 sum(temperatures) / len(temperatures), 2
   
@@ -115,16 +115,16 @@ sum(temperatures) / len(temperatures), 2
   
 return averages
   
-def get\_unique\_warnings(warning\_events):
+def get_unique_warnings(warning_events):
   
 """Возвращает множество уникальных аварийных стоек."""
 
   
 return {
   
-event\["rack\_id"\]
+event["rack_id"]
   
-for event in warning\_events
+for event in warning_events
   
 }
   ```
@@ -133,19 +133,19 @@ for event in warning\_events
   ```python
 import sys
   
-from variant\_mod import (
+from variant_mod import (
   
-find\_hotspots,
+find_hotspots,
   
-get\_rack\_averages,
+get_rack_averages,
   
-get\_unique\_warnings
+get_unique_warnings
   
 )
   
 def main():
   
-max\_temp = 35.0
+max_temp = 35.0
 
   
 if len(sys.argv) > 1:
@@ -153,7 +153,7 @@ if len(sys.argv) > 1:
   
 try:
   
-max\_temp = float(sys.argv\[1\])
+max_temp = float(sys.argv[1])
 
   
 except ValueError:
@@ -165,30 +165,30 @@ return
   
 racks = {
   
-'Rack-1': \[28.5, 29.0, 30.1\],
+'Rack-1': [28.5, 29.0, 30.1],
 
   
-'Rack-2': \[36.2, 38.0, 35.5\],
+'Rack-2': [36.2, 38.0, 35.5],
 
   
-'Rack-3': \[25.0, 26.1, 25.5\]
+'Rack-3': [25.0, 26.1, 25.5]
 
   
 }
   
-averages = get\_rack\_averages(racks)
+averages = get_rack_averages(racks)
   
-hotspots = find\_hotspots(racks, max\_temp)
+hotspots = find_hotspots(racks, max_temp)
   
-warning\_events = \[
+warning_events = [
   
-{"rack\_id": rack}
+{"rack_id": rack}
   
 for rack in hotspots
+
+]
   
-\]
-  
-unique\_warnings = get\_unique\_warnings(warning\_events)
+unique_warnings = get_unique_warnings(warning_events)
 
   
 print("=== МОНИТОРИНГ КЛИМАТА ЦОД ===")
@@ -197,28 +197,28 @@ print("Средние температуры стоек:", averages)
   
 print(
   
-f"Перегретые стойки (>{max\_temp}°C):",
+f"Перегретые стойки (>{max_temp}°C):",
   
 hotspots
   
 )
   
-print("Уникальные аварийные стойки:", unique\_warnings)
+print("Уникальные аварийные стойки:", unique_warnings)
 
   
-if \_\_name\_\_ == "\_\_main\_\_":
+if __name__ == "__main__":
   
 main()
   ```
 **Анализ работы программы**
   
-После запуска главной программы выполняется импорт функций из модуля variant\_mod.py. Далее задаётся допустимый температурный предел. Если пользователь не передал собственное значение, используется стандартное значение 35 °C.
+После запуска главной программы выполняется импорт функций из модуля variant_mod.py. Далее задаётся допустимый температурный предел. Если пользователь не передал собственное значение, используется стандартное значение 35 °C.
 
   
-Затем создаётся словарь с температурными показателями трёх серверных стоек. С помощью функции get\_rack\_averages() рассчитывается средняя температура каждой стойки.
+Затем создаётся словарь с температурными показателями трёх серверных стоек. С помощью функции get_rack_averages() рассчитывается средняя температура каждой стойки.
 
   
-Функция find\_hotspots() сравнивает полученные значения с установленным пределом и определяет зоны перегрева. Функция get\_unique\_warnings() формирует множество стоек, для которых были обнаружены аварийные события, исключая повторения.
+Функция find_hotspots() сравнивает полученные значения с установленным пределом и определяет зоны перегрева. Функция get_unique_warnings() формирует множество стоек, для которых были обнаружены аварийные события, исключая повторения.
 
   
 **Результат выполнения программы**
