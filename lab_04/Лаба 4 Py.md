@@ -106,6 +106,10 @@ git add .
 ```
 git commit -m "Initial commit: create structure and lab_01" 
 ```
+[master (root-commit) abc1234] Initial commit: create structure and lab_01
+ 1 file changed, 10 insertions(+)
+ create mode 100644 lab_01/название_твоего_файла
+ 
 Таким образом, создана первая запись в истории изменений проекта. 
 
 # **2.6. Создание удалённого репозитория на GitHub** 
