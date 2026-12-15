@@ -106,15 +106,15 @@ git add .
 ```
 git commit -m "Initial commit: create structure and lab_01" 
 ```
-[master (root-commit) abc1234] Initial commit: create structure and lab_01
+[master (root-commit) 27f3c49] Initial commit: create structure and lab_01
  1 file changed, 10 insertions(+)
- create mode 100644 lab_01/название_твоего_файла
+ create mode 100644 lab_01/lab_01.py
  
 Таким образом, создана первая запись в истории изменений проекта. 
 
 # **2.6. Создание удалённого репозитория на GitHub** 
 
-На сайте GitHub был создан новый репозиторий с названием programminglabs. 
+На сайте GitHub был создан новый репозиторий с названием programming-labs. 
 
 # **2.7. Связывание локального и удалённого репозиториев** 
 
@@ -126,6 +126,14 @@ git branch -M main
 
 git push -u origin main 
 ```
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 4 threads
+Writing objects: 100% (3/3), done.
+To https://github.com/IvanDoronin7/programming-labs.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
 Первая команда добавляет адрес удалённого репозитория, вторая задаёт название основной ветки main, а третья отправляет коммиты и файлы на GitHub. 
 
 После успешной отправки содержимое локального репозитория становится доступным на странице созданного проекта. 
