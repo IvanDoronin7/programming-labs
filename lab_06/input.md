@@ -73,7 +73,7 @@ Matplotlib в одном документе. Это упрощает прове�
     изменения продольной и боковой скоростей.
 
 **Программный код**
-
+``` python
 import numpy as np\
 import matplotlib.pyplot as plt\
 from scipy.integrate import solve_ivp\
@@ -142,7 +142,7 @@ ax\[2\].legend()\
 \
 plt.tight_layout()\
 plt.show()
-
+```
 **\
 **
 
