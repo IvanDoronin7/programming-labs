@@ -84,6 +84,16 @@ mkdir lab_01
 ```
 git status 
 ```
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        lab_01/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
 Она позволяет определить, какие файлы изменены, добавлены или ещё не отслеживаются Git. 
 
 # **2.5. Фиксация изменений** 
