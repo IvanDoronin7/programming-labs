@@ -127,11 +127,17 @@ git branch -M main
 git push -u origin main 
 ```
 Enumerating objects: 4, done.
+
 Counting objects: 100% (4/4), done.
+
 Delta compression using up to 4 threads
+
 Writing objects: 100% (3/3), done.
+
 To https://github.com/IvanDoronin7/programming-labs.git
+
  * [new branch]      main -> main
+   
 branch 'main' set up to track 'origin/main'.
 
 Первая команда добавляет адрес удалённого репозитория, вторая задаёт название основной ветки main, а третья отправляет коммиты и файлы на GitHub. 
