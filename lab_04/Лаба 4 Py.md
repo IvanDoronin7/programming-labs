@@ -75,7 +75,6 @@ git init
 ```
 Initialized empty Git repository in C:/Users/ivand/programming-labs/.git/
 ```
-В папке проекта появилась скрытая директория .git, в которой хранится история изменений. 
 
 # **2.4. Создание структуры проекта** 
 
@@ -87,6 +86,8 @@ mkdir lab_01
 ```
 git status 
 ```
+Она позволяет определить, какие файлы изменены, добавлены или ещё не отслеживаются Git. 
+```
 On branch master
 
 No commits yet
@@ -96,8 +97,7 @@ Untracked files:
         lab_01/
 
 nothing added to commit but untracked files present (use "git add" to track)
-
-Она позволяет определить, какие файлы изменены, добавлены или ещё не отслеживаются Git. 
+```
 
 # **2.5. Фиксация изменений** 
 
@@ -109,11 +109,13 @@ git add .
 ```
 git commit -m "Initial commit: create structure and lab_01" 
 ```
+
+Таким образом, создана первая запись в истории изменений проекта. 
+```
 [master (root-commit) 27f3c49] Initial commit: create structure and lab_01
  1 file changed, 10 insertions(+)
  create mode 100644 lab_01/lab_01.py
- 
-Таким образом, создана первая запись в истории изменений проекта. 
+```
 
 # **2.6. Создание удалённого репозитория на GitHub** 
 
@@ -129,6 +131,10 @@ git branch -M main
 
 git push -u origin main 
 ```
+Первая команда добавляет адрес удалённого репозитория, вторая задаёт название основной ветки main, а третья отправляет коммиты и файлы на GitHub. 
+
+После успешной отправки содержимое локального репозитория становится доступным на странице созданного проекта. 
+```
 Enumerating objects: 4, done.
 
 Counting objects: 100% (4/4), done.
@@ -142,10 +148,8 @@ To https://github.com/IvanDoronin7/programming-labs.git
  * [new branch]      main -> main
    
 branch 'main' set up to track 'origin/main'.
+```
 
-Первая команда добавляет адрес удалённого репозитория, вторая задаёт название основной ветки main, а третья отправляет коммиты и файлы на GitHub. 
-
-После успешной отправки содержимое локального репозитория становится доступным на странице созданного проекта. 
 
 # **2.8. Использование Markdown** 
 
