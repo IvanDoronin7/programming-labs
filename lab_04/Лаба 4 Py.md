@@ -44,11 +44,10 @@
 ```
 git --version 
 ```
+В результате отображается установленная версия Git.
 ```
 git version 2.56.0.windows.2
 ```
-
-В результате отображается установленная версия Git. 
 
 # **2.2. Настройка Git** 
 
@@ -72,8 +71,9 @@ cd programming-labs
 ```
 git init 
 ```
+В папке проекта появилась скрытая директория .git, в которой хранится история изменений. 
 ```
-Initialized empty Git repository in C:/Users/User/programming-labs/.git/
+Initialized empty Git repository in C:/Users/ivand/programming-labs/.git/
 ```
 В папке проекта появилась скрытая директория .git, в которой хранится история изменений. 
 
