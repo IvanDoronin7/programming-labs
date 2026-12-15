@@ -45,6 +45,7 @@
 git --version 
 ```
 В результате отображается установленная версия Git.
+
 Вывод
 ```
 git version 2.56.0.windows.2
@@ -73,6 +74,7 @@ cd programming-labs
 git init 
 ```
 В папке проекта появилась скрытая директория .git, в которой хранится история изменений. 
+
 Вывод
 ```
 Initialized empty Git repository in C:/Users/ivand/programming-labs/.git/
@@ -89,6 +91,7 @@ mkdir lab_01
 git status 
 ```
 Она позволяет определить, какие файлы изменены, добавлены или ещё не отслеживаются Git. 
+
 Вывод
 ```
 On branch master
@@ -114,6 +117,7 @@ git commit -m "Initial commit: create structure and lab_01"
 ```
 
 Таким образом, создана первая запись в истории изменений проекта. 
+
 Вывод
 ```
 [master (root-commit) 27f3c49] Initial commit: create structure and lab_01
@@ -138,6 +142,7 @@ git push -u origin main
 Первая команда добавляет адрес удалённого репозитория, вторая задаёт название основной ветки main, а третья отправляет коммиты и файлы на GitHub. 
 
 После успешной отправки содержимое локального репозитория становится доступным на странице созданного проекта. 
+
 Вывод
 ```
 Enumerating objects: 4, done.
